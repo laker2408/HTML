@@ -87,14 +87,14 @@ button{font:inherit;}
     <h1>EK Changelog</h1>
     <div class="subtitle">BCU Firmware Release Timeline</div>
     <div class="stats">
-      <div>Total <strong>7</strong> records</div>
-      <div><strong>41</strong> update items</div>
-      <div>2025-04-18 ~ 2026-06-03</div>
+      <div>Total <strong>8</strong> records</div>
+      <div><strong>50</strong> update items</div>
+      <div>2025-04-18 ~ 2026-11-06</div>
     </div>
     <div class="latest-versions" aria-label="Latest firmware version">
-      <span>BCU V1.0.45</span>
+      <span>BCU V1.1.04</span>
     </div>
-    <div class="archive-note">Last updated 2026-07-21. Earlier version changes are hidden.</div>
+    <div class="archive-note">Last updated 2026-11-27. Earlier version changes are hidden.</div>
   </header>
   <div class="filter-bar">
     <span class="label">Firmware:</span>
@@ -106,7 +106,21 @@ button{font:inherit;}
 <script>
 const releases=[
   {
-    date:"2026-06-03",from:"V1.0.44",to:"V1.0.45",latest:true,
+    date:"2026-11-06",from:"V1.0.45",to:"V1.1.04",latest:true,
+    items:[
+      "Added ET battery compatibility.",
+      "Added ADC fault alarm.",
+      "Added low-temperature backup power function.",
+      "Limited ET parallel connection to a maximum of 4 units.",
+      "Added dynamic parallel voltage threshold.",
+      "Optimized parallel fault handling: system shuts down after 1 hour.",
+      "Optimized PCS data stability and communication fault handling.",
+      "Optimized heating current sampling.",
+      "Optimized permanent undervoltage trigger logic."
+    ]
+  },
+  {
+    date:"2026-06-03",from:"V1.0.44",to:"V1.0.45",latest:false,
     items:[
       "Added stack detection function.",
       "Added energy correction strategy.",

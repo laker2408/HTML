@@ -87,11 +87,11 @@ button{font:inherit;}
     <div class="stats">
       <div>Total <strong id="record-count">0</strong> records</div>
       <div><strong id="item-count">0</strong> update items</div>
-      <div>Last updated: <strong>2026-10-30</strong></div>
+      <div>Last updated: <strong>2026-11-27</strong></div>
     </div>
     <div class="latest-versions" aria-label="Latest firmware versions">
       <span>PPM V1.03</span>
-      <span>EVCC Single Phase V1.01</span>
+      <span>EVCC Single Phase V1.03</span>
       <span>EVCC Three Phase V1.04</span>
     </div>
     <div class="subtitle" style="margin-top:12px">Earlier version changes are hidden.</div>
@@ -108,9 +108,29 @@ button{font:inherit;}
 <script type="text/plain" id="changelog-source">
 Part 1 - L MAX
 
-Current latest version: PPM 1.03 / EVCC Single Phase 1.01 / EVCC Three Phase 1.04 (Last updated 2026/10/30; earlier version changes are hidden)
+Current latest version: PPM 1.03 / EVCC Single Phase 1.03 / EVCC Three Phase 1.04 (Last updated 2026/11/27; earlier version changes are hidden)
 
 L MAX Firmware Releases
+
+2026/11/12 - L MAX (Single Phase) EVCC V1.01 -> V1.03 (Latest Single-Phase EVCC, 8 items)
+
+
+Added CP voltage drift alarms and optimized vehicle interoperability.
+
+Added fault classification for leakage current detection, distinguishing between self-test faults and runtime faults.
+
+Added SN data validity verification.
+
+Added vehicle-side reservation configuration function.
+
+Optimized ATE mode to support configuration of time zone and other parameters.
+
+Optimized AC relay fault detection process.
+
+Optimized alarm reporting after incorrect RS485 wiring.
+
+Added PE detection self-adaptation.
+
 
 2026/10/13 - L MAX (Three Phase) EVCC V1.02 -> V1.04 (Latest Three-Phase EVCC, 9 items)
 
@@ -158,7 +178,7 @@ Optimized upgrade stability.
 Optimized operation mode logic: supports switching operation modes during charging or upgrade process.
 
 
-2026/7/16 - L MAX (Single Phase) EVCC V1.00 -> V1.01 (Latest Single-Phase EVCC, 3 items)
+2026/7/16 - L MAX (Single Phase) EVCC V1.00 -> V1.01 (3 items)
 
 
 Optimized leakage current detection process.
