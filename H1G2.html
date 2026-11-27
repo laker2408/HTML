@@ -98,22 +98,31 @@ button{font:inherit;}
 <script>
 const releases=[
   {date:'2026-10-12',product:'H1-G2_Master',old:'V1.59',new:'V1.61',items:[
-    'Optimized voltage protection and startup time for the Brazilian grid code.',
-    'Increased the maximum export limit setting to 30000.',
-    'Added Hot Standby and Cold Standby functions.',
-    'Optimized PV feed-in behavior when the meter is disabled.',
-    'Optimized off-grid overload protection.',
-    'Optimized over-frequency derating.',
-    'Added AirGate (AG) meter import.'
+    'Optimized Brazilian grid code voltage protection parameters and startup connection time settings to comply with local Brazilian grid requirements.',
+    'Optimized exportlimit maximum value to 30000.',
+    'Optimized handling for the scenario when external 485 dispatch completes in Standby mode.',
+    'Added hot/cold standby function.',
+    'Added PV feed-in permission control when meter is disabled; AC port power is limited when meter is enabled and lost.',
+    'Optimized off-grid overload protection logic.',
+    'Optimized interrupt time parameters.',
+    'Optimized BUS overvoltage handling in parallel system off-grid grid code scenarios.',
+    'Optimized timer logic after ISO detection.',
+    'Optimized the over-frequency derating function.',
+    'Optimized load calculation logic under parallel DC dispatch.',
+    'Added AG meter function import.'
   ]},
   {date:'2026-10-12',product:'H1-G2_Manager',old:'V1.79',new:'V1.82',items:[
-    'Added Meter 3 energy statistics.',
-    'Added EV charger SN upload.',
-    'Added dual-CT self-adaptation.',
-    'Added three-phase meter configuration.',
-    'Added feed-in control based on the meter enable setting.',
-    'Added forced Standby function.',
-    'Optimized fault injection duration to 15 minutes.',
+    'Optimized meter3 energy statistics.',
+    'Added charging pile SN information upload.',
+    'Optimized ATE mode function: supports entering ATE mode independently, no active data push, screen displays identifier, and normal operation mode resumes after power cycle.',
+    'Optimized wireless meter read wait time.',
+    'Added dual CT self-adaptation function.',
+    'Added three-phase meter configuration, supporting phase selection and single-phase or total power specification, compatible with three-phase meters (three-phase bypass meters only support total power).',
+    'Optimized meter enable status control: no feed-in when meter is enabled and lost; feed-in by default when meter is disabled.',
+    'Optimized local UI OnGrid menu display logic.',
+    'Optimized hot standby mode display.',
+    'Added forced standby mode function, supporting forced cold standby and forced hot standby modes.',
+    'Added fault injection function, with 15-minute duration.',
     'Added AirGate meter support.'
   ]},
   {date:'2026-08-19',product:'H1-G2_Manager',old:'V1.78',new:'V1.79',items:[
