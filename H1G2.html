@@ -98,7 +98,6 @@ button{font:inherit;}
 <script>
 const releases=[
   {date:'2026-10-12',product:'H1-G2_Master',old:'V1.59',new:'V1.61',items:[
-    'Optimized Brazilian grid code voltage protection parameters and startup connection time settings to comply with local Brazilian grid requirements.',
     'Optimized exportlimit maximum value to 30000.',
     'Optimized handling for the scenario when external 485 dispatch completes in Standby mode.',
     'Added hot/cold standby function.',
@@ -138,11 +137,9 @@ const releases=[
     'Optimized rectifier bridge zero-crossing closing control.',
     'Optimized reactive power enable logic for remote scheduling.',
     'Optimized overload and voltage abnormality handling logic.',
-    'Optimized power factor display compensation.',
-    'Load Limit and Generate Limit parameters now apply under Australian grid code requirements.'
+    'Optimized power factor display compensation.'
   ]},
   {date:'2026-07-30',product:'H1-G2_Manager',old:'V1.76',new:'V1.78',items:[
-    'Optimized platform reading after setting Hungarian language.',
     'Added PV linkage for EV chargers.',
     'Added power factor reporting.',
     'Updated 5-second energy flow diagram protocol.',
@@ -155,7 +152,6 @@ const releases=[
     'Optimized Standby mode.',
     'Optimized read/write for external protocol register 49136.',
     'Optimized energy flow diagram in PV-EPS mode.',
-    'Updated Hungarian language terms.',
     'Optimized Meter3 reading strategy on startup.'
   ]},
   {date:'2026-06-05',product:'H1-G2_Master',old:'V1.55',new:'V1.57',items:[
@@ -163,7 +159,6 @@ const releases=[
     'Added ANU power limitation and fan speed control functions.',
     'Optimized system operation logic under off-grid overload conditions.',
     'Optimized meter exception handling logic.',
-    'Optimized grid code compliance for South Africa and Sri Lanka.',
     'Optimized Load Limit and Generate Limit control priority and default parameter configuration under ANU functionality.'
   ]},
   {date:'2026-06-05',product:'H1-G2_Manager',old:'V1.73',new:'V1.76',items:[
@@ -172,9 +167,7 @@ const releases=[
     'Added LoadLimitPower and GenerationLimitPower parameters.',
     'Added Internal Fan Adaptive functionality.',
     'Added Work Mode configuration in Time-of-Use (TOU) mode.',
-    'Added Hungarian language support.',
-    'Retained daily energy generation data after restoring factory settings.',
-    'Optimized French language translations.'
+    'Retained daily energy generation data after restoring factory settings.'
   ]},
   {date:'2026-05-15',product:'H1-G2_Master',old:'V1.53',new:'V1.55',items:[
     'Optimized EPS-PF function.',
@@ -182,10 +175,8 @@ const releases=[
     'Optimized Peak Shaving mode logic.',
     'Optimized battery upgrade and SOC setting logic.',
     'Added inverter output limiting function when meter communication is lost.',
-    'Added configurable AC + Bypass maximum current limit function (for Australian requirements).',
     'Optimized Mode Schedule function.',
     'Optimized factory reset logic to retain historical power generation data after reset.',
-    'Added Romania Grid Code No. 42 support.',
     'Optimized battery scheduling operation logic.',
     'Optimized energy statistics data.',
     'Optimized VPP dispatch logic.'
@@ -200,7 +191,6 @@ const releases=[
     'Optimized battery heating function logic.',
     'Added parallel address and parallel quantity upload support.',
     'Added configurable Max Input Current function.',
-    'Optimized the G100 function, which can only be enabled after meter connection.',
     'Added DRM1 and DRM5 support.',
     'Changed the screen display from "PV EPS MODE" to "OFF Grid".'
   ]},
@@ -209,11 +199,9 @@ const releases=[
     'Shortened battery heating mode recovery time.',
     'Optimized time-of-use scheduling strategy.',
     'Improved parallel operation scenarios.',
-    'Added PV-EPS functionality under Brazil grid standards.',
     'Supports automatic grounding recovery.',
     'Optimized VPP dispatch strategy.',
     'Added 2.5 kW and 4 kW model options.',
-    'Default off-grid NPE relay engagement under Hungary grid standards.',
     'Off-grid dual EPS function set to default off.'
   ]},
   {date:'2026-04-03',product:'H1-G2_Manager',old:'V1.69',new:'V1.70',items:[
@@ -246,12 +234,10 @@ const releases=[
     'Added local fault reporting, active error reporting, and historical fault records for BypassRelayOpenWarning and BypassRelayClosedWarning; added remote fault reporting (ID8) for BypassRelayFail.',
     'Added support for remotely starting the second adaptive channel for 3-phase 6CT.',
     'Increased the maximum WiFi firmware upgrade size for the BMU to 512 KB (previously 256 KB).',
-    'Fixed the G100 error caused by configuring a three-phase meter while a single-phase meter is actually connected.',
     'Fixed the issue with reading register 46003.'
   ]},
   {date:'2025-11-24',product:'H1-G2_Master',old:'V1.45',new:'V1.47',items:[
     'Fixed standby function logic',
-    'Added safety standards: No. 24 (Malaysia), No. 28 (Sri Lanka)',
     'Added parameter settings within time-of-use intervals',
     'Added/optimized battery heating with constant current mode',
     'Optimized power scheduling',
@@ -262,7 +248,6 @@ const releases=[
     'Added support for additional time-segment parameter configuration, with up to 1–24 time segments. Supported additional parameters include Import Limited Power, Export Limited Power, PV Limited Power, and Reactive Power (effective when DSP version ≥ 1.46).',
     'Updated the default charge/discharge power of new devices to 6000 (previously 0).',
     'Fixed the issue where the system failed to enter forced-charge mode during standby.',
-    'For models under the UK safety parameters, when the time-segment mode is set to Force Charge AC, the PV system is now allowed to feed back to the grid once the battery reaches the target SOC.',
     'Upgrade optimization: upgrading to the same firmware version is now permitted; during USB or remote upgrade, WiFi commands are not processed.',
     'Modified behavior so that setting Meter 1 type via local or remote configuration no longer triggers a Manager reboot.',
     'Added Meter2 auto-adaptation for 3-phase 6-CT smart meters: enabling auto-adaptation on the local screen allows automatic calibration of Meter2 and corrects the issue where a 3-phase meter without G100 connection did not report errors.',
@@ -289,8 +274,6 @@ const releases=[
     'Remote function code protocol updated'
   ]},
   {date:'2025-09-20',product:'H1-G2_Manager',old:'V1.56',new:'V1.58',items:[
-    'Added G100 function support for CT-based meter detection.',
-    'Extended standard display support to 105 (Ireland-Mini) and updated standard 30 display (Ireland-Micro).',
     'Added remote-configurable EPS_PF function.',
     'Added platform setting to enable PV anti-hiccup function.',
     'Updated PCS data upload to include the current Time-of-Use (TOU) period.'
@@ -301,7 +284,6 @@ const releases=[
     'Improved battery firmware upgrade process',
     'Remote control priority is now higher than time-of-use',
     'Modified battery information upload mechanism',
-    'Added Australian VPP backend scheduling function',
     'Updated three-phase meter reading method'
   ]},
   {date:'2025-07-30',product:'H1-G2_Master',old:'V1.38',new:'V1.40',items:[
@@ -309,8 +291,7 @@ const releases=[
     'German 14A safety standard added',
     'Added maxSOCGrid parameter',
     'Optimized conditions for entering UPS mode',
-    'Optimized power scheduling',
-    'Added AC input current limit of 40A (restricted to Australian safety standard)'
+    'Optimized power scheduling'
   ]},
   {date:'2025-07-15',product:'H1-G2-Slave',old:'V1.03',new:'V1.04',items:[
     'Add PV EPS mode function'
@@ -318,16 +299,13 @@ const releases=[
   {date:'2025-07-15',product:'H1-G2_Master',old:'V1.35',new:'V1.38',items:[
     'Modify the default value of OnGridMinSOC to 10',
     'Optimize UPS functionality.',
-    'Australian safety parameters are modified according to regulations.',
     'Power scheduling optimization',
     'EPS overload increases the error mechanism.'
   ]},
   {date:'2025-07-15',product:'H1-G2_Manager',old:'V1.53',new:'V1.54',items:[
-    'Add remote settings for G100 parameters',
     'Add PV EPS mode related information upload'
   ]},
   {date:'2025-05-14',product:'H1-G2_Manager',old:'V1.52',new:'V1.53',items:[
-    'Add French display',
     'Added ExportLimitedPower and ImportLimitedPower parameters to data transmission.'
   ]},
   {date:'2025-04-30',product:'H1-G2_Master',old:'V1.33',new:'V1.35',items:[
